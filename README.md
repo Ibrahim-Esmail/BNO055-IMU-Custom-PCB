@@ -51,7 +51,7 @@ Choosed a custom board over an off-the-shelf module to optimize cost, size and s
 | **Connectors** | pin headers |
 
 
-## 🛠️ PCB Layout & Design Decisions
+## 🛠️ PCB Layout
 
 
 <table>  
