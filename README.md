@@ -25,7 +25,7 @@ A BNO055 IMU, integrates an accelerometer, gyroscope, and magnetometer. The sens
   </tr>
 </table>
 
-## 📌 Overview
+## Overview
 Choosed a custom board over an off-the-shelf module to optimize cost, size and system integration, with full control over layout, dimensions, component selection and interfaces
 
 **Project at a glance**
@@ -40,7 +40,7 @@ Choosed a custom board over an off-the-shelf module to optimize cost, size and s
 | **Fabrication** | NextPCB  |
 | **Status** | ✅ Designed · ✅ Assembled · ✅ Tested |
 
-## ✨ Key Features & Specifications
+## Key Features & Specifications
 
 | Parameter | Value |
 |-----------|-------|
@@ -51,7 +51,7 @@ Choosed a custom board over an off-the-shelf module to optimize cost, size and s
 | **Connectors** | pin headers |
 
 
-## 🛠️ PCB Layout
+## PCB Layout
 
 
 <table>  
