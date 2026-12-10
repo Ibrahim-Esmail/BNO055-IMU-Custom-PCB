@@ -32,7 +32,7 @@ Choosed a custom board over an off-the-shelf module to optimize cost, size and s
 
 | Item | Details |
 |------|---------|
-| **Project type** | University Technical Team project |
+| **Project type** | University Robotics Team Project |
 | **Duration** | 4 hours (Nov 2026)  |
 | **Board size** | 20 mm × 24.5 mm |
 | **Layers** | 2 |
